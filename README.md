@@ -1,21 +1,31 @@
-People Analytics Dashboard — IBM HR Data
-Dashboard de People Analytics construído com Power BI para análise de rotatividade e performance de RH.
-Sobre o projeto
-Analisei um dataset público da IBM com dados de 1.470 funcionários para identificar padrões de rotatividade (attrition), distribuição salarial e perfil dos colaboradores por departamento.
+# People Analytics: turnover e salários com Power BI
 
-O objetivo foi praticar análise de dados de Pessoas & Cultura — área que conecta indicadores de RH com decisões estratégicas de negócio.
-O que o dashboard mostra
-- Total de funcionários — visão geral do headcount
-- Taxa de rotatividade (Attrition) — 16,12% de turnover no período analisado
-- Salário médio por departamento — Sales lidera, seguido de Human Resources e Research & Development
-- Attrition por departamento — Research & Development concentra o maior volume de saídas em números absolutos
+**Dashboard de RH sobre a base IBM HR Analytics (1.470 funcionários) que mede a taxa de rotatividade, compara salários por departamento e mostra onde as saídas se concentram.**
 
-Stack
-- Power BI Desktop
-- DAX (medidas básicas)
-- Dataset: IBM HR Analytics Employee Attrition & Performance
-Sobre mim
-Estou em transição de carreira para a área de dados. Curso Inteligência Artificial na FIAP e trabalho com Python, SQL, Machine Learning e Cloud (AWS) nos projetos do curso.
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![DAX](https://img.shields.io/badge/DAX-4B5563?style=flat-square)
 
-[LinkedIn](https://www.linkedin.com/in/pedrogu-moreira) | [GitHub](https://github.com/pedromoreira427)
+## ✨ Principais achados
 
+- **Turnover de 16,1%** no período analisado.
+- **Vendas tem o maior salário médio**, seguido de Recursos Humanos e Pesquisa & Desenvolvimento.
+- **Pesquisa & Desenvolvimento concentra o maior número absoluto de saídas**, o que pede olhar a taxa por departamento antes de qualquer conclusão.
+
+## 📊 O que o dashboard mostra
+
+| Visual | Pergunta de negócio |
+|---|---|
+| Headcount total | Qual é o tamanho da força de trabalho? |
+| Taxa de attrition | Quantas pessoas estamos perdendo? |
+| Salário médio por departamento | A remuneração é equilibrada entre áreas? |
+| Attrition por departamento | Onde a rotatividade pesa mais? |
+
+## 🔧 Como abrir
+
+1. Instale o [Power BI Desktop](https://powerbi.microsoft.com/desktop/) (gratuito, Windows).
+2. Abra `People_Analytics_HR.pbix`.
+
+**Dados:** [IBM HR Analytics Employee Attrition & Performance](https://www.kaggle.com/datasets/pavansubhasht/ibm-hr-analytics-attrition-dataset), base fictícia criada por cientistas de dados da IBM.
+
+## 👤 Autor
+
+**Pedro Gustavo França Moreira** · Estudante de Inteligência Artificial na FIAP · [LinkedIn](https://www.linkedin.com/in/pedrogu-moreira) · [GitHub](https://github.com/pedromoreira427)
